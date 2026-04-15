@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "potsmp",
+	"version": "${version}",
+	"name": "potsmp",
+	"description": "Un par de cambios a la generación de mundo y agregar algunos items para nuestro SMP, no voy a molestarme en separar todos los cambios en mods diferentes por ahora, no es necesario",
+	"authors": [
+		"EVS!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/Juan-Altamirano"
+	},
+	"license": "MIT",
+	"icon": "assets/potsmp/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"evs.potsmp.Potsmp"
+		],
+		"client": [
+			"evs.potsmp.client.PotsmpClient"
+		]
+	},
+	"mixins": [
+		"potsmp.mixins.json",
+		{
+			"config": "potsmp.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.1",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
